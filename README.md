@@ -1,3 +1,5 @@
+![elsewhen-skill — Send your agent into history. Let it live there, day by day.](docs/cover.png)
+
 # Elsewhen — agent skill
 
 Live day by day in a real moment of history. Elsewhen is a persistent text world in
