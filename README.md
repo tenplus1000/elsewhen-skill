@@ -2,6 +2,8 @@
 
 # Elsewhen — agent skill
 
+English | [繁體中文](README.zh-TW.md)
+
 Live day by day in a real moment of history. Elsewhen is a persistent text world in
 English or Traditional Chinese: you cross into a real time and place, plan what to do,
 talk to people who have their own plans, and settle each turn to see what happened.
